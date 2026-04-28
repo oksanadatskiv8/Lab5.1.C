@@ -1,0 +1,16 @@
+﻿  UnitTest5.1.С.cpp
+C:\Student\Lab5.1.C\Lab5.1.C\FuzzyNumber.h(10,47): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.С.cpp')
+  
+C:\Student\Lab5.1.C\Lab5.1.C\FuzzyNumber.h(12,29): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.С.cpp')
+  
+C:\Student\Lab5.1.C\Lab5.1.C\FuzzyNumber.cpp(6,56): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.С.cpp')
+  
+C:\Student\Lab5.1.C\Lab5.1.C\FuzzyNumber.cpp(15,38): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.С.cpp')
+  
+     Creating library C:\Student\Lab5.1.C\x64\Debug\UnitTest5.1.С.lib and object C:\Student\Lab5.1.C\x64\Debug\UnitTest5.1.С.exp
+LINK : warning LNK4232: name UnitTest5.1.С.dll contains non-ASCII characters, DLL may not load on system with ANSI codepage other than 1251
+  UnitTest5.1.С.vcxproj -> C:\Student\Lab5.1.C\x64\Debug\UnitTest5.1.С.dll
